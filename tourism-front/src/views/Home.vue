@@ -3,7 +3,7 @@
     <!-- Carousel -->
     <el-carousel height="400px" class="home-carousel">
       <el-carousel-item v-for="item in 3" :key="item">
-        <div class="carousel-slide" :style="{ backgroundImage: `url(https://picsum.photos/seed/photo-${item === 1 ? '1506905925346-21bda4d32df4' : item === 2 ? '1528127269322-539801943592' : '1500531277313-e216427a5a53'}/1200/500&h=400&fit=crop)` }">
+        <div class="carousel-slide" :style="{ backgroundImage: `url(https://api.ixiaowai.cn/${['api/api.php','gqapi/gqapi.php','mcapi/mcapi.php'][item-1]})` }">
           <div class="carousel-text">
             <h2>{{ item === 1 ? '探索世界之美' : item === 2 ? '享受旅程每一刻' : '发现未知的风景' }}</h2>
             <p>{{ item === 1 ? '精心打造旅游线路，带您领略各地风光' : item === 2 ? '专业的服务团队，为您量身定制完美旅程' : '从山川到大海，总有您心仪的旅行目的地' }}</p>
@@ -44,7 +44,7 @@
       <el-row :gutter="20">
         <el-col :span="8" v-for="route in recommendRoutes" :key="route.id">
           <el-card shadow="hover" class="route-card" @click="$router.push(`/tour/${route.id}`)">
-            <img :src="route.coverImage || 'https://picsum.photos/seed/photo-1506905925346-21bda4d32df4/400/300'" alt="" class="route-img" />
+            <img :src="route.coverImage || 'https://api.ixiaowai.cn/api/api.php'" alt="" class="route-img" />
             <div class="route-info">
               <h4>{{ route.title }}</h4>
               <p class="route-dest">{{ route.destination }}</p>
@@ -62,7 +62,7 @@
       <el-row :gutter="20">
         <el-col :span="8" v-for="article in articles" :key="article.id">
           <el-card shadow="hover" class="article-card" @click="$router.push(`/article/${article.id}`)">
-            <img :src="article.coverImage || 'https://picsum.photos/seed/photo-1504711434969-e33886168d6c/400/300'" alt="" class="article-img" />
+            <img :src="article.coverImage || 'https://api.ixiaowai.cn/gqapi/gqapi.php'" alt="" class="article-img" />
             <h4>{{ article.title }}</h4>
             <p class="article-summary">{{ article.summary }}</p>
           </el-card>
@@ -86,10 +86,10 @@ const statCards = [
   { key: 'totalAmount', label: '交易金额' }
 ]
 const destinations = [
-  { name: '云南', count: 12, img: 'https://picsum.photos/seed/photo-1559827291-cb5e79802ae9/400/300' },
-  { name: '海南', count: 8, img: 'https://picsum.photos/seed/photo-1540202404-a2f29016b523/400/300' },
-  { name: '西藏', count: 6, img: 'https://picsum.photos/seed/photo-1569411032431-07598b0012c2/400/300' },
-  { name: '四川', count: 10, img: 'https://picsum.photos/seed/photo-1528164344705-47542687000d/400/300' }
+  { name: '云南', count: 12, img: 'https://api.ixiaowai.cn/mcapi/mcapi.php' },
+  { name: '海南', count: 8, img: 'https://api.ixiaowai.cn/api/api.php' },
+  { name: '西藏', count: 6, img: 'https://api.ixiaowai.cn/gqapi/gqapi.php' },
+  { name: '四川', count: 10, img: 'https://api.ixiaowai.cn/mcapi/mcapi.php' }
 ]
 const recommendRoutes = ref([])
 const articles = ref([])

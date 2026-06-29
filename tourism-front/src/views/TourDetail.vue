@@ -129,7 +129,7 @@ onMounted(async () => {
       try {
         images.value = typeof detail.value.images === 'string' ? JSON.parse(detail.value.images) : detail.value.images
       } catch (e) {
-        images.value = [detail.value.coverImage || 'https://picsum.photos/seed/photo-1506905925346-21bda4d32df4/800/500']
+        images.value = [detail.value.coverImage || 'https://api.ixiaowai.cn/gqapi/gqapi.php']
       }
     }
     if (images.value.length === 0 && detail.value.coverImage) {

@@ -10,7 +10,7 @@
         <el-table-column prop="id" label="ID" width="60" />
         <el-table-column label="封面" width="100">
           <template #default="{ row }">
-            <img :src="row.coverImage || 'https://picsum.photos/seed/photo-1506905925346-21bda4d32df4?w=100'" style="width:80px;height:50px;object-fit:cover;border-radius:4px" />
+            <img :src="row.coverImage || 'https://api.ixiaowai.cn/gqapi/gqapi.php'" style="width:80px;height:50px;object-fit:cover;border-radius:4px" />
           </template>
         </el-table-column>
         <el-table-column prop="title" label="标题" />

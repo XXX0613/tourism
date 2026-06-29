@@ -46,7 +46,7 @@
         <el-row :gutter="20">
           <el-col :span="8" v-for="route in routeList" :key="route.id" style="margin-bottom:20px">
             <el-card shadow="hover" class="tour-card" @click="$router.push(`/tour/${route.id}`)">
-              <img :src="route.coverImage || 'https://picsum.photos/seed/photo-1506905925346-21bda4d32df4/400/300'" alt="" class="card-img" />
+              <img :src="route.coverImage || 'https://api.ixiaowai.cn/api/api.php'" alt="" class="card-img" />
               <div class="card-body">
                 <h4>{{ route.title }}</h4>
                 <p class="card-dest"><el-icon><Location /></el-icon> {{ route.destination }}</p>

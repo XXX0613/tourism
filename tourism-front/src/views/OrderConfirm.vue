@@ -7,7 +7,7 @@
         <div class="confirm-section">
           <h4>线路信息</h4>
           <div class="route-info-box">
-            <img :src="routeInfo.coverImage || 'https://picsum.photos/seed/photo-1506905925346-21bda4d32df4/400/300'" alt="" class="route-thumb" />
+            <img :src="routeInfo.coverImage || 'https://api.ixiaowai.cn/mcapi/mcapi.php'" alt="" class="route-thumb" />
             <div class="route-text">
               <h3>{{ routeInfo.title }}</h3>
               <p>{{ routeInfo.destination }} | {{ routeInfo.days }}天</p>
