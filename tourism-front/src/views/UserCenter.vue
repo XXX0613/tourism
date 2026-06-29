@@ -43,7 +43,7 @@
           <el-row :gutter="20" v-loading="favLoading">
             <el-col :span="8" v-for="fav in favorites" :key="fav.id" style="margin-bottom:20px">
               <el-card shadow="hover" class="fav-card">
-                <img :src="fav.coverImage || 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400'" alt="" class="fav-img" @click="$router.push(`/tour/${fav.routeId}`)" />
+                <img :src="fav.coverImage || 'https://picsum.photos/seed/photo-1506905925346-21bda4d32df4/400/300'" alt="" class="fav-img" @click="$router.push(`/tour/${fav.routeId}`)" />
                 <h4 @click="$router.push(`/tour/${fav.routeId}`)" style="cursor:pointer">{{ fav.title || '未知线路' }}</h4>
                 <div class="fav-footer">
                   <span class="fav-price">¥{{ fav.price || 0 }}</span>
