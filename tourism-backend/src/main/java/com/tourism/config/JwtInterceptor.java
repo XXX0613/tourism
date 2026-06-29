@@ -1,11 +1,13 @@
 package com.tourism.config;
 
 import com.tourism.util.JwtUtil;
+import io.jsonwebtoken.Claims;
 import org.springframework.stereotype.Component;
 import org.springframework.web.servlet.HandlerInterceptor;
 
 import javax.servlet.http.HttpServletRequest;
 import javax.servlet.http.HttpServletResponse;
+import java.util.Date;
 
 @Component
 public class JwtInterceptor implements HandlerInterceptor {
