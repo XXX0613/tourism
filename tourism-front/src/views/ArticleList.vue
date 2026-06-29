@@ -11,7 +11,7 @@
     </div>
     <div class="article-list">
       <div v-for="article in articles" :key="article.id" class="article-item" @click="$router.push(`/article/${article.id}`)">
-        <img :src="article.coverImage || 'https://api.ixiaowai.cn/gqapi/gqapi.php'" alt="" class="article-cover" />
+        <img :src="article.coverImage || 'http://localhost:8088/api/images/bing/0'" alt="" class="article-cover" />
         <div class="article-body">
           <h3>{{ article.title }}</h3>
           <p class="article-summary">{{ article.summary }}</p>

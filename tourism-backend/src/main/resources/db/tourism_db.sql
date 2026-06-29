@@ -120,21 +120,21 @@ INSERT INTO `category` (`name`, `description`, `sort`) VALUES
 ('定制游', '个性化定制旅游', 4);
 
 INSERT INTO `tour_route` (`title`, `cover_image`, `category_id`, `price`, `original_price`, `days`, `destination`, `description`, `schedule`, `notice`, `images`, `tags`, `sales`, `status`, `is_hot`, `is_recommend`) VALUES
-('桂林山水甲天下4日游', 'https://api.ixiaowai.cn/api/api.php', 1, 1899.00, 2399.00, 4, '桂林', '桂林山水甲天下，乘船游览漓江，感受阳朔西街风情', '第一天：抵达桂林，游览象鼻山\n第二天：乘船游漓江至阳朔\n第三天：阳朔骑行，银子岩\n第四天：龙脊梯田，返程', '请携带身份证，注意防晒', '["https://api.ixiaowai.cn/gqapi/gqapi.php","https://api.ixiaowai.cn/mcapi/mcapi.php"]', '热门,推荐', 328, 1, 1, 1),
-('三亚浪漫海岛5日游', 'https://api.ixiaowai.cn/api/api.php', 1, 2999.00, 3599.00, 5, '三亚', '阳光沙滩海浪，享受热带海岛度假时光', '第一天：抵达三亚，自由活动\n第二天：蜈支洲岛一日游\n第三天：南山寺+天涯海角\n第四天：亚龙湾潜水\n第五天：免税店购物，返程', '注意防晒，自备泳衣', '["https://api.ixiaowai.cn/gqapi/gqapi.php","https://api.ixiaowai.cn/mcapi/mcapi.php"]', '热门,海岛', 456, 1, 1, 1),
-('云南丽江大理6日游', 'https://api.ixiaowai.cn/api/api.php', 1, 3299.00, 3999.00, 6, '云南', '丽江古城、大理洱海、玉龙雪山', '详细行程见正文', '高原地区注意防寒', '["https://api.ixiaowai.cn/gqapi/gqapi.php","https://api.ixiaowai.cn/mcapi/mcapi.php"]', '热门,推荐', 287, 1, 1, 0),
-('泰国曼谷芭提雅7日游', 'https://api.ixiaowai.cn/api/api.php', 2, 4599.00, 5599.00, 7, '泰国', '大皇宫、芭提雅海滩、人妖秀', '详细行程见正文', '需要护照，提前办理签证', '["https://api.ixiaowai.cn/gqapi/gqapi.php","https://api.ixiaowai.cn/mcapi/mcapi.php"]', '出境,海岛', 198, 1, 1, 0),
-('日本东京大阪6日游', 'https://api.ixiaowai.cn/api/api.php', 2, 6999.00, 7999.00, 6, '日本', '东京迪士尼、富士山、大阪心斋桥', '详细行程见正文', '需要护照，提前办理签证', '["https://api.ixiaowai.cn/gqapi/gqapi.php","https://api.ixiaowai.cn/mcapi/mcapi.php"]', '出境,购物', 156, 1, 0, 0),
-('杭州西湖乌镇3日游', 'https://api.ixiaowai.cn/api/api.php', 3, 899.00, 1299.00, 3, '杭州', '西湖泛舟、灵隐寺、乌镇水乡', '详细行程见正文', '周末出行，注意高峰', '["https://api.ixiaowai.cn/gqapi/gqapi.php","https://api.ixiaowai.cn/mcapi/mcapi.php"]', '周边,短途', 521, 1, 0, 1),
-('张家界森林公园4日游', 'https://api.ixiaowai.cn/api/api.php', 1, 2199.00, 2699.00, 4, '张家界', '张家界国家森林公园、天门山、玻璃栈道', '详细行程见正文', '山区温差大，带外套', '["https://api.ixiaowai.cn/gqapi/gqapi.php","https://api.ixiaowai.cn/mcapi/mcapi.php"]', '热门', 234, 1, 1, 0),
-('西藏拉萨林芝8日游', 'https://api.ixiaowai.cn/api/api.php', 1, 5999.00, 6999.00, 8, '西藏', '布达拉宫、大昭寺、纳木错、林芝桃花', '详细行程见正文', '高原反应需注意，提前服用红景天', '["https://api.ixiaowai.cn/gqapi/gqapi.php","https://api.ixiaowai.cn/mcapi/mcapi.php"]', '推荐,深度', 89, 1, 0, 0);
+('桂林山水甲天下4日游', 'http://localhost:8088/api/images/bing/0', 1, 1899.00, 2399.00, 4, '桂林', '桂林山水甲天下，乘船游览漓江，感受阳朔西街风情', '第一天：抵达桂林，游览象鼻山\n第二天：乘船游漓江至阳朔\n第三天：阳朔骑行，银子岩\n第四天：龙脊梯田，返程', '请携带身份证，注意防晒', '["http://localhost:8088/api/images/bing/1","http://localhost:8088/api/images/bing/2"]', '热门,推荐', 328, 1, 1, 1),
+('三亚浪漫海岛5日游', 'http://localhost:8088/api/images/bing/3', 1, 2999.00, 3599.00, 5, '三亚', '阳光沙滩海浪，享受热带海岛度假时光', '第一天：抵达三亚，自由活动\n第二天：蜈支洲岛一日游\n第三天：南山寺+天涯海角\n第四天：亚龙湾潜水\n第五天：免税店购物，返程', '注意防晒，自备泳衣', '["http://localhost:8088/api/images/bing/4","http://localhost:8088/api/images/bing/5"]', '热门,海岛', 456, 1, 1, 1),
+('云南丽江大理6日游', 'http://localhost:8088/api/images/bing/6', 1, 3299.00, 3999.00, 6, '云南', '丽江古城、大理洱海、玉龙雪山', '详细行程见正文', '高原地区注意防寒', '["http://localhost:8088/api/images/bing/7","http://localhost:8088/api/images/bing/0"]', '热门,推荐', 287, 1, 1, 0),
+('泰国曼谷芭提雅7日游', 'http://localhost:8088/api/images/bing/1', 2, 4599.00, 5599.00, 7, '泰国', '大皇宫、芭提雅海滩、人妖秀', '详细行程见正文', '需要护照，提前办理签证', '["http://localhost:8088/api/images/bing/2","http://localhost:8088/api/images/bing/3"]', '出境,海岛', 198, 1, 1, 0),
+('日本东京大阪6日游', 'http://localhost:8088/api/images/bing/4', 2, 6999.00, 7999.00, 6, '日本', '东京迪士尼、富士山、大阪心斋桥', '详细行程见正文', '需要护照，提前办理签证', '["http://localhost:8088/api/images/bing/5","http://localhost:8088/api/images/bing/6"]', '出境,购物', 156, 1, 0, 0),
+('杭州西湖乌镇3日游', 'http://localhost:8088/api/images/bing/7', 3, 899.00, 1299.00, 3, '杭州', '西湖泛舟、灵隐寺、乌镇水乡', '详细行程见正文', '周末出行，注意高峰', '["http://localhost:8088/api/images/bing/0","http://localhost:8088/api/images/bing/1"]', '周边,短途', 521, 1, 0, 1),
+('张家界森林公园4日游', 'http://localhost:8088/api/images/bing/2', 1, 2199.00, 2699.00, 4, '张家界', '张家界国家森林公园、天门山、玻璃栈道', '详细行程见正文', '山区温差大，带外套', '["http://localhost:8088/api/images/bing/3","http://localhost:8088/api/images/bing/4"]', '热门', 234, 1, 1, 0),
+('西藏拉萨林芝8日游', 'http://localhost:8088/api/images/bing/5', 1, 5999.00, 6999.00, 8, '西藏', '布达拉宫、大昭寺、纳木错、林芝桃花', '详细行程见正文', '高原反应需注意，提前服用红景天', '["http://localhost:8088/api/images/bing/6","http://localhost:8088/api/images/bing/7"]', '推荐,深度', 89, 1, 0, 0);
 
 INSERT INTO `article` (`title`, `cover_image`, `summary`, `content`, `type`, `status`, `view_count`) VALUES
-('2024年国庆旅游出行提示', 'https://api.ixiaowai.cn/api/api.php', '国庆假期旅游安全与文明出行提示', '<h2>国庆旅游安全提示</h2><p>国庆假期即将来临，为保障广大游客出行安全，特发布以下提示：</p><p>1. 提前规划行程，避开高峰时段出行。</p><p>2. 注意天气变化，做好防寒保暖准备。</p><p>3. 保管好个人财物，谨防丢失被盗。</p><p>4. 遵守景区规定，文明游览观光。</p>', 'notice', 1, 1024),
-('云南旅游最全攻略', 'https://api.ixiaowai.cn/gqapi/gqapi.php', '云南旅游必去景点与美食推荐', '<h2>云南旅游攻略</h2><p>云南四季如春，是国内热门旅游目的地。以下为您整理云南最全旅游攻略：</p><h3>必去景点</h3><p>丽江古城、大理洱海、玉龙雪山、泸沽湖、香格里拉、西双版纳等。</p><h3>美食推荐</h3><p>过桥米线、汽锅鸡、野生菌火锅、丽江粑粑等。</p>', 'strategy', 1, 856),
-('冬季出游注意事项', 'https://api.ixiaowai.cn/mcapi/mcapi.php', '冬季旅游安全与保暖建议', '<h2>冬季出游注意事项</h2><p>冬季旅游需要注意以下事项：</p><p>1. 关注目的地天气，准备充足保暖衣物。</p><p>2. 冰雪路面注意防滑，选择防滑性能好的鞋子。</p><p>3. 自驾出行检查车辆状况，携带防滑链。</p><p>4. 泡温泉注意时间不宜过长。</p>', 'news', 1, 532);
+('2024年国庆旅游出行提示', 'http://localhost:8088/api/images/bing/0', '国庆假期旅游安全与文明出行提示', '<h2>国庆旅游安全提示</h2><p>国庆假期即将来临，为保障广大游客出行安全，特发布以下提示：</p><p>1. 提前规划行程，避开高峰时段出行。</p><p>2. 注意天气变化，做好防寒保暖准备。</p><p>3. 保管好个人财物，谨防丢失被盗。</p><p>4. 遵守景区规定，文明游览观光。</p>', 'notice', 1, 1024),
+('云南旅游最全攻略', 'http://localhost:8088/api/images/bing/1', '云南旅游必去景点与美食推荐', '<h2>云南旅游攻略</h2><p>云南四季如春，是国内热门旅游目的地。以下为您整理云南最全旅游攻略：</p><h3>必去景点</h3><p>丽江古城、大理洱海、玉龙雪山、泸沽湖、香格里拉、西双版纳等。</p><h3>美食推荐</h3><p>过桥米线、汽锅鸡、野生菌火锅、丽江粑粑等。</p>', 'strategy', 1, 856),
+('冬季出游注意事项', 'http://localhost:8088/api/images/bing/2', '冬季旅游安全与保暖建议', '<h2>冬季出游注意事项</h2><p>冬季旅游需要注意以下事项：</p><p>1. 关注目的地天气，准备充足保暖衣物。</p><p>2. 冰雪路面注意防滑，选择防滑性能好的鞋子。</p><p>3. 自驾出行检查车辆状况，携带防滑链。</p><p>4. 泡温泉注意时间不宜过长。</p>', 'news', 1, 532);
 
 INSERT INTO `banner` (`title`, `image_url`, `link_url`, `sort`, `status`) VALUES
-('桂林山水', 'https://api.ixiaowai.cn/api/api.php', '/tour', 1, 1),
-('三亚海岛', 'https://api.ixiaowai.cn/gqapi/gqapi.php', '/tour', 2, 1),
-('云南风光', 'https://api.ixiaowai.cn/mcapi/mcapi.php', '/tour', 3, 1);
+('桂林山水', 'http://localhost:8088/api/images/bing/3', '/tour', 1, 1),
+('三亚海岛', 'http://localhost:8088/api/images/bing/4', '/tour', 2, 1),
+('云南风光', 'http://localhost:8088/api/images/bing/5', '/tour', 3, 1);
