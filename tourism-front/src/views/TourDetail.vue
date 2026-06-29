@@ -129,7 +129,7 @@ onMounted(async () => {
       try {
         images.value = typeof detail.value.images === 'string' ? JSON.parse(detail.value.images) : detail.value.images
       } catch (e) {
-        images.value = [detail.value.coverImage || 'http://localhost:8088/api/images/bing/5']
+        images.value = [detail.value.coverImage || 'http://localhost:8088/images/bing_5.jpg']
       }
     }
     if (images.value.length === 0 && detail.value.coverImage) {

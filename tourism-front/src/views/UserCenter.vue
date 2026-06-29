@@ -43,7 +43,7 @@
           <el-row :gutter="20" v-loading="favLoading">
             <el-col :span="8" v-for="fav in favorites" :key="fav.id" style="margin-bottom:20px">
               <el-card shadow="hover" class="fav-card">
-                <img :src="fav.coverImage || 'http://localhost:8088/api/images/bing/7'" alt="" class="fav-img" @click="$router.push(`/tour/${fav.routeId}`)" />
+                <img :src="fav.coverImage || 'http://localhost:8088/images/bing_7.jpg'" alt="" class="fav-img" @click="$router.push(`/tour/${fav.routeId}`)" />
                 <h4 @click="$router.push(`/tour/${fav.routeId}`)" style="cursor:pointer">{{ fav.title || '未知线路' }}</h4>
                 <div class="fav-footer">
                   <span class="fav-price">¥{{ fav.price || 0 }}</span>

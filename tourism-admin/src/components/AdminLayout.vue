@@ -19,7 +19,7 @@
         <span>欢迎，管理员</span>
         <el-button type="danger" size="small" @click="logout">退出登录</el-button>
       </el-header>
-      <el-main class="admin-main"><router-view /></el-main>
+      <el-main class="admin-main"><slot /></el-main>
     </el-container>
   </el-container>
 </template>

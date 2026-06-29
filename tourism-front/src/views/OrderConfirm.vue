@@ -7,7 +7,7 @@
         <div class="confirm-section">
           <h4>线路信息</h4>
           <div class="route-info-box">
-            <img :src="routeInfo.coverImage || 'http://localhost:8088/api/images/bing/6'" alt="" class="route-thumb" />
+            <img :src="routeInfo.coverImage || 'http://localhost:8088/images/bing_6.jpg'" alt="" class="route-thumb" />
             <div class="route-text">
               <h3>{{ routeInfo.title }}</h3>
               <p>{{ routeInfo.destination }} | {{ routeInfo.days }}天</p>

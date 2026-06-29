@@ -10,6 +10,7 @@ const routes = [
   { path: '/admin/user', name: 'UserManage', component: () => import('../views/UserManage.vue'), meta: { requireAuth: true } },
   { path: '/admin/article', name: 'ArticleManage', component: () => import('../views/ArticleManage.vue'), meta: { requireAuth: true } },
   { path: '/admin/banner', name: 'BannerManage', component: () => import('../views/BannerManage.vue'), meta: { requireAuth: true } },
+  { path: '/', redirect: '/admin/login' },
   { path: '/admin', redirect: '/admin/login' },
 ]
 

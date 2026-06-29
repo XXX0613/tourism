@@ -3,7 +3,7 @@
     <!-- Carousel -->
     <el-carousel height="400px" class="home-carousel">
       <el-carousel-item v-for="item in 3" :key="item">
-        <div class="carousel-slide" :style="{ backgroundImage: `url(http://localhost:8088/api/images/bing/${item-1})` }">
+        <div class="carousel-slide" :style="{ backgroundImage: `url(http://localhost:8088/images/bing_${item-1}.jpg)` }">
           <div class="carousel-text">
             <h2>{{ item === 1 ? '探索世界之美' : item === 2 ? '享受旅程每一刻' : '发现未知的风景' }}</h2>
             <p>{{ item === 1 ? '精心打造旅游线路，带您领略各地风光' : item === 2 ? '专业的服务团队，为您量身定制完美旅程' : '从山川到大海，总有您心仪的旅行目的地' }}</p>
@@ -44,7 +44,7 @@
       <el-row :gutter="20">
         <el-col :span="8" v-for="route in recommendRoutes" :key="route.id">
           <el-card shadow="hover" class="route-card" @click="$router.push(`/tour/${route.id}`)">
-            <img :src="route.coverImage || 'http://localhost:8088/api/images/bing/6'" alt="" class="route-img" />
+            <img :src="route.coverImage || 'http://localhost:8088/images/bing_6.jpg'" alt="" class="route-img" />
             <div class="route-info">
               <h4>{{ route.title }}</h4>
               <p class="route-dest">{{ route.destination }}</p>
@@ -62,7 +62,7 @@
       <el-row :gutter="20">
         <el-col :span="8" v-for="article in articles" :key="article.id">
           <el-card shadow="hover" class="article-card" @click="$router.push(`/article/${article.id}`)">
-            <img :src="article.coverImage || 'http://localhost:8088/api/images/bing/7'" alt="" class="article-img" />
+            <img :src="article.coverImage || 'http://localhost:8088/images/bing_7.jpg'" alt="" class="article-img" />
             <h4>{{ article.title }}</h4>
             <p class="article-summary">{{ article.summary }}</p>
           </el-card>
@@ -86,10 +86,10 @@ const statCards = [
   { key: 'totalAmount', label: '交易金额' }
 ]
 const destinations = [
-  { name: '云南', count: 12, img: 'http://localhost:8088/api/images/bing/0' },
-  { name: '海南', count: 8, img: 'http://localhost:8088/api/images/bing/1' },
-  { name: '西藏', count: 6, img: 'http://localhost:8088/api/images/bing/2' },
-  { name: '四川', count: 10, img: 'http://localhost:8088/api/images/bing/3' }
+  { name: '云南', count: 12, img: 'http://localhost:8088/images/bing_0.jpg' },
+  { name: '海南', count: 8, img: 'http://localhost:8088/images/bing_1.jpg' },
+  { name: '西藏', count: 6, img: 'http://localhost:8088/images/bing_2.jpg' },
+  { name: '四川', count: 10, img: 'http://localhost:8088/images/bing_3.jpg' }
 ]
 const recommendRoutes = ref([])
 const articles = ref([])

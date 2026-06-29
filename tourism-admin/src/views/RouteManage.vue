@@ -10,7 +10,7 @@
         <el-table-column prop="id" label="ID" width="60" />
         <el-table-column label="封面" width="100">
           <template #default="{ row }">
-            <img :src="row.coverImage || 'http://localhost:8088/api/images/bing/1'" style="width:80px;height:50px;object-fit:cover;border-radius:4px" />
+            <img :src="row.coverImage || 'http://localhost:8088/images/bing_1.jpg'" style="width:80px;height:50px;object-fit:cover;border-radius:4px" />
           </template>
         </el-table-column>
         <el-table-column prop="title" label="标题" />
